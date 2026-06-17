@@ -1,0 +1,453 @@
+/* PALETA META-IMAGEN: negro y dorado */
+:root {
+  --negro: #050505;
+  --negro-suave: #111111;
+  --negro-tarjeta: #181818;
+  --dorado: #C9A646;
+  --dorado-claro: #F3D77A;
+  --dorado-oscuro: #8F6F22;
+  --blanco: #FFF8E8;
+  --boton-claro: #E8D7A5;
+}
+
+/* DESPLAZAMIENTO SUAVE */
+html {
+  scroll-behavior: smooth;
+}
+
+/* CONFIGURACIÓN GENERAL */
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--negro);
+  color: var(--blanco);
+}
+
+/* SECCIONES GENERALES */
+.seccion {
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* PORTADA */
+.portada {
+  min-height: 100vh;
+  padding: 80px 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.95)),
+    url("fondo.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+/* TÍTULO PRINCIPAL */
+.portada h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: 135px;
+  font-weight: normal;
+  color: var(--dorado-claro);
+  text-shadow: 0 0 22px rgba(243,215,122,0.55);
+  margin-bottom: 60px;
+}
+
+/* PÁGINAS INTERNAS */
+.pagina {
+  min-height: 100vh;
+  text-align: center;
+  padding: 100px 60px;
+
+  background:
+    radial-gradient(circle at top, #1b1b1b, #050505 75%);
+}
+
+.pagina h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: 95px;
+  font-weight: normal;
+  color: var(--dorado-claro);
+  text-shadow: 0 0 14px rgba(243,215,122,0.35);
+    /* Baja el título */
+  margin-top: 80px;
+
+  /* Acerca el título al contenido */
+  margin-bottom: 20px;
+}
+
+.pagina p {
+  color: var(--blanco);
+}
+
+/* ====================================== */
+/* SECCIÓN VIDEO PODCAST */
+/* ====================================== */
+
+.seccion-video {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contenedor-video {
+  width: 75%;
+  max-width: 1000px;
+
+  margin: 10px auto 15px auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 25px;
+}
+
+.texto-video-lado {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: left;
+
+  padding-left: 80px;
+}
+
+.texto-video {
+  font-size: 38px;
+  line-height: 1.6;
+
+  color: var(--blanco);
+
+  text-align: left;
+
+  max-width: 520px;
+
+  margin: 0;
+}
+
+.imagen-video-lado {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+}
+
+.imagen-claqueta {
+  width: 370px;
+  max-width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+
+  filter: none;
+  box-shadow: none;
+  border: none;
+}
+
+.botones-video {
+  text-align: center;
+  margin-top: -20px;
+}
+
+.botones-video .boton {
+  margin-top: 5px;
+}
+
+/* TEXTO GUÍA */
+.descripcion-guia {
+  width: 72%;
+  margin: 60px auto 70px auto;
+
+  text-align: justify;
+  text-align-last: center;
+
+  font-size: 35px;
+  line-height: 1.8;
+}
+
+.texto-guia {
+  width: 72%;
+  margin: 0 auto 70px auto;
+
+  text-align: justify;
+  text-align: center;
+
+  font-size: 35px;
+  line-height: 1.5;
+}
+
+/* TEXTO PDF */
+/* ====================================== */
+/* SECCIÓN PDF / PROFES CURIOSOS */
+/* ====================================== */
+
+.seccion-pdf {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contenedor-pdf {
+  width: 75%;
+  max-width: 1000px;
+
+  margin: 0px auto 10px auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.texto-pdf-lado {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: left;
+
+  /* Mueve el texto hacia la derecha */
+  padding-left: 90px;
+}
+
+.texto-pdf {
+  font-size: 38px;
+  line-height: 1.6;
+
+  color: var(--blanco);
+
+  text-align: left;
+
+  max-width: 520px;
+
+  margin: 0;
+}
+
+.imagen-pdf-lado {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+}
+
+.imagen-nino-curioso {
+  width: 380px;
+  max-width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+
+  filter: none;
+  box-shadow: none;
+  border: none;
+}
+
+.botones-pdf {
+  text-align: center;
+  margin-top: -35px;
+}
+
+/* BOTONES */
+.boton {
+  margin-top: 5px;
+
+  background: var(--boton-claro);
+  color: #111111;
+
+  padding: 18px 38px;
+
+  border-radius: 35px;
+  border: 2px solid var(--dorado);
+
+  text-decoration: none;
+
+  font-size: 24px;
+
+  display: inline-block;
+
+  transition: 0.3s ease;
+
+  box-shadow: 0 0 15px rgba(201,166,70,0.25);
+}
+
+.boton:hover {
+  background: var(--dorado-claro);
+  color: #000000;
+
+  transform: scale(1.05);
+
+  box-shadow: 0 0 25px rgba(243,215,122,0.45);
+}
+
+/* CONTACTO */
+.contacto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CORREO */
+.correo {
+  font-size: 58px;
+  color: var(--dorado-claro);
+  margin: 90px 0;
+  text-align: center;
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  .seccion,
+  .portada,
+  .pagina,
+  .seccion-video,
+  .seccion-pdf,
+  .contacto {
+    min-height: auto !important;
+    height: auto !important;
+  }
+
+  .portada {
+    padding: 120px 25px 110px 25px !important;
+  }
+
+  .pagina {
+    padding: 90px 25px 95px 25px !important;
+  }
+
+  .portada h1 {
+    font-size: 74px !important;
+    line-height: 1.05 !important;
+    margin: 35px 0 45px 0 !important;
+  }
+
+  .pagina h1 {
+    font-size: 74px !important;
+    line-height: 1.1 !important;
+    margin: 20px 0 25px 0 !important;
+  }
+
+  .descripcion-guia {
+    width: 90% !important;
+    font-size: 23px !important;
+    line-height: 1.5 !important;
+    margin: 25px auto 30px auto !important;
+  }
+
+  .texto-guia,
+  .texto-video,
+  .texto-pdf {
+    width: 92% !important;
+    font-size: 26px !important;
+    line-height: 1.4 !important;
+    margin: 20px auto 25px auto !important;
+    text-align: center !important;
+  }
+
+  .contenedor-video,
+  .contenedor-pdf {
+    width: 90% !important;
+    margin: 10px auto 25px auto !important;
+    gap: 20px !important;
+    flex-direction: column !important;
+  }
+
+  .texto-video-lado,
+  .texto-pdf-lado {
+    padding-left: 0 !important;
+    text-align: center !important;
+  }
+
+  .imagen-claqueta,
+  .imagen-nino-curioso {
+    width: 230px !important;
+    margin: 0 auto !important;
+  }
+
+  .botones-video,
+  .botones-pdf {
+    margin-top: 0 !important;
+  }
+
+  .boton {
+    font-size: 18px !important;
+    padding: 13px 24px !important;
+    margin-top: 12px !important;
+  }
+
+  .correo {
+    font-size: 26px !important;
+    width: 90% !important;
+    word-break: break-word !important;
+    margin: 30px auto !important;
+  }
+
+  .margen {
+    width: 150px !important;
+  }
+}
+
+
+/* MÁRGENES DECORATIVAS DORADAS */
+
+.margen {
+  position: fixed;
+  width: 350px;
+  height: auto;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.margen-superior-izquierda {
+  top: 0;
+  left: 0;
+}
+
+.margen-inferior-derecha {
+  bottom: 0;
+  right: 0;
+  transform: rotate(180deg);
+}
